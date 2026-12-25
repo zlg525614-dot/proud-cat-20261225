@@ -7,6 +7,7 @@ spilled coffee, wordless. This program copies the finished 1024x1024
 JPEG shipped in the repository to /output/entry.png for the bounty gate.
 """
 
+# Wordless by design: the cat's expression carries the joke.
 import os
 import shutil
 import sys
